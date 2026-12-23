@@ -2,7 +2,7 @@
 
 **Graduate Offices & Study Area**　/　**研究生办公室与自习区**
 
-[中文漫游](https://wenshuishi0528.github.io/UW-MSE-Roberts-Hall-4F/?lang=zh)　·　[Explore in English](https://wenshuishi0528.github.io/UW-MSE-Roberts-Hall-4F/?lang=en)　·　[Wenshuishi](https://github.com/Wenshuishi0528)　·　v1.0.0
+[中文漫游](https://wenshuishi0528.github.io/UW-MSE-Roberts-Hall-4F/?lang=zh)　·　[Explore in English](https://wenshuishi0528.github.io/UW-MSE-Roberts-Hall-4F/?lang=en)　·　[Wenshuishi](https://github.com/Wenshuishi0528)　·　v1.0.1
 
 ## Roberts Hall 四楼西侧
 
